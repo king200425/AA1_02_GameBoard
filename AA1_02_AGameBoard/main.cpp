@@ -1,6 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include "Types.h"
+#include "GameBoard.h"
 
 using std::cout;
 using std::endl;
@@ -18,13 +19,14 @@ int main() {
     int rows = 0;
     int cols = 0;
     file >> rows >> cols;
-    
     file.close();
 
-    // 5. Imprimir para verificar
-    cout << "==== TEST ===="<<endl;
-    cout << "Filas leidas: " << rows << endl;
-    cout << "Columnas leidas: " << cols << endl;
-    cout << "=============="<<endl;
+    //Probar
+    BoardCell** board = nullptr;
+    Player player;
+
+    initializeBoard(board, rows, cols, player);   // Poner mapa
+	printBoard(board, rows, cols);                //Dibujar mapa
+    destroyBoard(board, rows);                    //Quitar mapa
 
 }

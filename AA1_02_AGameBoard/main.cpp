@@ -1,5 +1,7 @@
 #include <iostream>
 #include <fstream>
+#include <cstdlib>
+#include <ctime>
 #include "Types.h"
 #include "GameBoard.h"
 
@@ -7,6 +9,9 @@ using std::cout;
 using std::endl;
 
 int main() {
+    std::srand(static_cast<unsigned>(time(nullptr)));
+    // Inicializar la semilla de n¨²meros aleatorios
+    std::srand(static_cast<unsigned>(time(nullptr)));
     std::ifstream file("config.txt");
     
     // 2. Comprobar si hay error al abrir

@@ -4,20 +4,18 @@
 using std::cout;
 using std::endl;
 
-// 1. Inicializa el tablero
+//Inicializa el tablero
 void initializeBoard(BoardCell**& board, int rows, int cols, Player& player) {
-    // a) Asignar memoria para las filas (Array de punteros)
     board = new BoardCell*[rows];
     
-    // b) Asignar memoria para las columnas de cada fila
+    //Asignar memoria para las columnas de cada fila
     for (int i = 0; i < rows; ++i) {
         board[i] = new BoardCell[cols];
     }
 
-    // c) Llenar con paredes en los bordes y vac¨ªo en el centro
+    //Llenar bordes con paredes y el centro vac¨ªo
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < cols; ++j) {
-            // Si es la primera/¨²ltima fila, o primera/¨²ltima columna -> Es PARED
             if (i == 0 || i == rows - 1 || j == 0 || j == cols - 1) {
                 board[i][j] = BoardCell::WALL;
             } else {
@@ -25,25 +23,66 @@ void initializeBoard(BoardCell**& board, int rows, int cols, Player& player) {
             }
         }
     }
+
+
+    //Calcular cantidad de casillas jugables (restando las paredes)
+    int playableCells = (rows - 2) * (cols - 2);
+
+    int maxSpikes = static_cast<int>(playableCells * 0.10f);
+    int maxGems = static_cast<int>(playableCells * 0.25f);
+
+    //Colocar pinchos (^) aleatoriamente
+    int spikesPlaced = 0;
+    while (spikesPlaced < maxSpikes) {
+     int r = (std::rand() % (rows - 2)) + 1;
+        int c = (std::rand() % (cols - 2)) + 1;
+
+        // Solo colocar si la casilla est¨¢ vac¨ªa
+        if (board[r][c] == BoardCell::EMPTY) {
+            board[r][c] = BoardCell::SPIKE;
+            spikesPlaced++;
+        }
+    }
+
+    //Colocar gemas (*) aleatoriamente
+    int gemsPlaced = 0;
+    while (gemsPlaced < maxGems) {
+        int r = (std::rand() % (rows - 2)) + 1;
+        int c = (std::rand() % (cols - 2)) + 1;
+        if (board[r][c] == BoardCell::EMPTY) {
+            board[r][c] = BoardCell::GEM;
+            gemsPlaced++;
+        }
+    }
+
+    //Colocar al jugador (P) aleatoriamente
+    int pr = (std::rand() % (rows - 2)) + 1;
+    int pc = (std::rand() % (cols - 2)) + 1;
+
+    player.pos.row = pr;
+    player.pos.col = pc;
+    board[pr][pc] = BoardCell::PLAYER; // Colocar en el mapa
 }
 
-//Imprime el tablero
+//Imprime el tablero actualizado
 void printBoard(BoardCell** board, int rows, int cols) {
-    cout << "=== TABLERO ACTUAL ===" << endl;
+    cout << "=== TABLERO DE JUEGO ===" << endl;
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < cols; ++j) {
-            if (board[i][j] == BoardCell::WALL) {
-                cout << " # "; // Wall
-            } else {
-				cout << " . "; // Empty
+            switch (board[i][j]) {
+            case BoardCell::WALL:   cout << " # "; break;
+            case BoardCell::EMPTY:  cout << " . "; break;
+            case BoardCell::SPIKE:  cout << " ^ "; break;
+            case BoardCell::GEM:    cout << " * "; break;
+            case BoardCell::PLAYER: cout << " P "; break;
             }
         }
         cout << endl;
     }
-    cout << "======================" << endl;
+    cout << "========================" << endl;
 }
 
-//Destruye el tablero
+//Destruye el tablero (Sin cambios)
 void destroyBoard(BoardCell**& board, int rows) {
     if (board != nullptr) {
         for (int i = 0; i < rows; ++i) {

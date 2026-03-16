@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "AA1_02_AGameBoard", "AA1_02_AGameBoard\AA1_02_AGameBoard.vcxproj", "{7511FA04-5EE6-4749-A320-38FA8E6D36F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Debug|x64.ActiveCfg = Debug|x64
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Debug|x64.Build.0 = Debug|x64
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Debug|x86.ActiveCfg = Debug|Win32
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Debug|x86.Build.0 = Debug|Win32
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Release|x64.ActiveCfg = Release|x64
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Release|x64.Build.0 = Release|x64
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Release|x86.ActiveCfg = Release|Win32
+		{7511FA04-5EE6-4749-A320-38FA8E6D36F7}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFBEAC11-5056-4594-B353-661D791C08FE}
+	EndGlobalSection
+EndGlobal

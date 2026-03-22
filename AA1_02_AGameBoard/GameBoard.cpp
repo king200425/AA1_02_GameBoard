@@ -92,3 +92,34 @@ void destroyBoard(BoardCell**& board, int rows) {
         board = nullptr;
     }
 }
+
+// Comprueba si el movimiento es v¨¢lido
+bool checkMovement(const Position& pos, PlayerMovement move, BoardCell** board, int rows, int cols) {
+    int nextRow = pos.row;
+    int nextCol = pos.col;
+
+    if (move == PlayerMovement::UP) nextRow--;
+    else if (move == PlayerMovement::DOWN) nextRow++;
+    else if (move == PlayerMovement::LEFT) nextCol--;
+    else if (move == PlayerMovement::RIGHT) nextCol++;
+
+    // Evitar salir del mapa o chocar con muros
+    if (nextRow < 0 || nextRow >= rows || nextCol < 0 || nextCol >= cols) return false;
+    if (board[nextRow][nextCol] == BoardCell::WALL) return false;
+
+    return true;
+}
+
+// Mueve al jugador
+void movePlayer(Player& player, PlayerMovement move, BoardCell** board) {
+    //Vaciar la casilla actual
+    board[player.pos.row][player.pos.col] = BoardCell::EMPTY;
+
+    if (move == PlayerMovement::UP) player.pos.row--;
+    else if (move == PlayerMovement::DOWN) player.pos.row++;
+    else if (move == PlayerMovement::LEFT) player.pos.col--;
+    else if (move == PlayerMovement::RIGHT) player.pos.col++;
+
+    //Dibujar al jugador en la nueva casilla
+    board[player.pos.row][player.pos.col] = BoardCell::PLAYER;
+}

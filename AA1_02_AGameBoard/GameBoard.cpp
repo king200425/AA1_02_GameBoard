@@ -123,3 +123,39 @@ void movePlayer(Player& player, PlayerMovement move, BoardCell** board) {
     //Dibujar al jugador en la nueva casilla
     board[player.pos.row][player.pos.col] = BoardCell::PLAYER;
 }
+
+// Suma 1 a la puntuaci¨®n del jugador
+void addScore(Player& player) {
+    player.score += 1;
+}
+
+// Verifica si hay una gema en la siguiente casilla
+bool existGem(const Position& playerPos, PlayerMovement move, BoardCell** board) {
+    int r = playerPos.row;
+    int c = playerPos.col;
+    if (move == PlayerMovement::UP) r--;
+    else if (move == PlayerMovement::DOWN) r++;
+    else if (move == PlayerMovement::LEFT) c--;
+    else if (move == PlayerMovement::RIGHT) c++;
+
+    return board[r][c] == BoardCell::GEM;
+}
+
+// Condici¨®n de Game Over
+bool gameOver(BoardCell** board, int rows, int cols, bool isSpikeStepped) {
+    //Si pis¨® un pincho, pierde autom¨¢ticamente
+    if (isSpikeStepped) {
+        return true;
+    }
+
+    for (int i = 0; i < rows; ++i) {
+        for (int j = 0; j < cols; ++j) {
+            if (board[i][j] == BoardCell::GEM) {
+                return false;
+            }
+        }
+    }
+
+    //Si no hay gemas, gana el juego
+    return true;
+}

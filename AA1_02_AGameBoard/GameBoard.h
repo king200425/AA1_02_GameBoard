@@ -14,3 +14,12 @@ bool checkMovement(const Position& pos, PlayerMovement move, BoardCell** board, 
 
 // Mueve al jugador a la nueva casilla
 void movePlayer(Player& player, PlayerMovement move, BoardCell** board);
+
+// Suma 1 a la puntuaci¨®n del jugador 
+void addScore(Player& player);
+
+// Verifica si hay una gema en la casilla destino
+bool existGem(const Position& playerPos, PlayerMovement move, BoardCell** board);
+
+// Determina si el juego termina (sin gemas o pisar pincho)
+bool gameOver(BoardCell** board, int rows, int cols, bool isSpikeStepped);

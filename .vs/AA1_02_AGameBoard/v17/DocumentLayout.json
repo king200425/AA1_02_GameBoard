@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|solutionrelative:AA1_02_AGameBoard\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|solutionrelative:AA1_02_AGameBoard\\GameBoard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|solutionrelative:AA1_02_AGameBoard\\GameBoard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|solutionrelative:AA1_02_AGameBoard\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7511FA04-5EE6-4749-A320-38FA8E6D36F7}|AA1_02_AGameBoard\\AA1_02_AGameBoard.vcxproj|D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\config.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -30,43 +30,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "GameBoard.cpp",
               "DocumentMoniker": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.cpp",
               "RelativeDocumentMoniker": "AA1_02_AGameBoard\\GameBoard.cpp",
               "ToolTip": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.cpp",
               "RelativeToolTip": "AA1_02_AGameBoard\\GameBoard.cpp",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAgwGMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAgwH4AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-03-16T18:44:11.373Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "GameBoard.h",
               "DocumentMoniker": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.h",
               "RelativeDocumentMoniker": "AA1_02_AGameBoard\\GameBoard.h",
               "ToolTip": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\GameBoard.h",
               "RelativeToolTip": "AA1_02_AGameBoard\\GameBoard.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-03-16T18:43:25.498Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "main.cpp",
               "DocumentMoniker": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\main.cpp",
               "RelativeDocumentMoniker": "AA1_02_AGameBoard\\main.cpp",
               "ToolTip": "D:\\chenk\\\u684C\u9762\\\u65B0\u5EFA\u6587\u4EF6\u5939\\gitHub\u4F5C\u4E1A\\AA1_02_GameBoard\\AA1_02_AGameBoard\\main.cpp",
               "RelativeToolTip": "AA1_02_AGameBoard\\main.cpp",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwFsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-03-16T18:37:10.92Z",
               "EditorCaption": ""
